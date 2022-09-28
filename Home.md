@@ -6,7 +6,7 @@ An anonymous credential scheme defines a way for people to hold authenticated pe
 
 **Code:** The articles in this wiki show representative code for each step in this process. The code comes from the passport-based credential repo [here](https://github.com/rozbb/zkcreds-passport-cli/).
 
-## Overview
+## How to make and use an anonymous credential
 
 Here is the rough lifetime of a credential.
 
