@@ -8,11 +8,11 @@ An anonymous credential scheme defines a way for people to hold authenticated pe
 
 ## How to make and use an anonymous credential
 
-Here is the rough lifetime of a credential.
+Here is the rough lifetime of a credential:
 
 **Defining credentials:** [docs](https://github.com/rozbb/zkcreds-rs/wiki/Defining-Credentials)
 
-* Everyone agrees on the attributes the credential should hold. [docs](
+* Everyone agrees on the attributes the credential should hold.
 * A user creates a credential.
 
 **Defining predicates:** [docs](https://github.com/rozbb/zkcreds-rs/wiki/Defining-Predicates)
@@ -22,8 +22,8 @@ Here is the rough lifetime of a credential.
 
 **Issuing credentials:** [docs](https://github.com/rozbb/zkcreds-rs/wiki/Issuing-Credentials)
 
-* The user then asks an _issuer_ to issue their credential. This may require the user to prove something about their credential first. We call this a _birth proof_. [docs](
+* The user then asks an _issuer_ to issue their credential. This may require the user to prove something about their credential first. We call this a _birth proof_.
 * The issuer _issues_ the credential.
 
 **Showing credentials:** [docs](https://github.com/rozbb/zkcreds-rs/wiki/Showing-Credentials)
-* Using all their predicate proofs, the user constructs a show proof by linking them all together
+* Using all their predicate proofs, the user constructs a show proof by linking them all together.
